@@ -12,7 +12,7 @@ public class DemoController {
 
     @GetMapping("/hello")
     public Map<String, String> hello() {
-        String s = "Yash"
+        String s = "Yash";
         return Map.of("message", "Hello! Your Spring Boot app was built with Jenkins.");
     }
 
